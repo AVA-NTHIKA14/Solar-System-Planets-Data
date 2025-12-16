@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Solar System </title>
+
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="milkyway"></div>
+
+    <div class="planet mercury"></div>
+    <div class="planet venus"></div>
+    <div class="planet earth"></div>
+    <div class="planet mars"></div>
+
+    <div class="planet jupiter">
+      <span class="ring"></span>
+    </div>
+
+    <div class="planet saturn">
+      <span class="ring"></span>
+    </div>
+
+    <div class="planet uranus"> </div>
+    <div class="planet neptune"></div>
+  </div>
+
+      
+
+    <div class="comet"></div>
+ 
+
+
+  <div class="container">
+    <header>
+      
+     
+      <div>
+        <h1>Solar System — Planets</h1>
+        
+      </div>
+    </header>
+
+    <div class="table-wrap">
+      <table role="table" aria-describedby="planet-desc">
+        <caption id="planet-description">
+          Key physical and orbital data for planets in our solar system.
+        </caption>
+<table>
+        <thead>
+          <tr>
+            <th scope="col">Planet</th>
+            <th scope="col">Order</th>
+            <th scope="col">Diameter (km)</th>
+            <th scope="col">Mass (×10²⁴ kg)</th>
+            <th scope="col">Gravity (m/s²)</th>
+            <th scope="col">Length of Day</th>
+            <th scope="col">Orbital Period (years)</th>
+            <th scope="col" class="center">Moons</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row">
+              <div class="planet-cell">
+                <div class="planet-swatch p-mercury" aria-hidden="true">Me</div>
+                <div>
+                  <div class="planet-name">Mercury</div>
+                  <div class="muted">Closest to the Sun</div>
+                </div>
+              </div>
+            </th>
+            <td class="numeric">1</td>
+            <td class="numeric">4,880</td>
+            <td class="numeric">0.330</td>
+            <td class="numeric">3.7</td>
+            <td class="numeric">1,407.5 hrs</td>
+            <td class="numeric">0.24</td>
+            <td class="center numeric">0</td>
+          </tr>
+
+          <tr>
+            <th scope="row">
+              <div class="planet-cell">
+                <div class="planet-swatch p-venus" aria-hidden="true">Ve</div>
+                <div>
+                  <div class="planet-name">Venus</div>
+                  <div class="muted">Earth’s twin</div>
+                </div>
+              </div>
+            </th>
+            <td class="numeric">2</td>
+            <td class="numeric">12,104</td>
+            <td class="numeric">4.87</td>
+            <td class="numeric">8.87</td>
+            <td class="numeric">5,832 hrs</td>
+            <td class="numeric">0.62</td>
+            <td class="center numeric">0</td>
+          </tr>
+
+          <tr>
+            <th scope="row">
+              <div class="planet-cell">
+                <div class="planet-swatch p-earth" aria-hidden="true">Ea</div>
+                <div>
+                  <div class="planet-name">Earth</div>
+                  <div class="muted">Our home</div>
+                </div>
+              </div>
+            </th>
+            <td class="numeric">3</td>
+            <td class="numeric">12,742</td>
+            <td class="numeric">5.97</td>
+            <td class="numeric">9.81</td>
+            <td class="numeric">24 hrs</td>
+            <td class="numeric">1.00</td>
+            <td class="center numeric">1</td>
+          </tr>
+
+          <tr>
+            <th scope="row">
+              <div class="planet-cell">
+                <div class="planet-swatch p-mars" aria-hidden="true">Ma</div>
+                <div>
+                  <div class="planet-name">Mars</div>
+                  <div class="muted">The Red Planet</div>
+                </div>
+              </div>
+            </th>
+            <td class="numeric">4</td>
+            <td class="numeric">6,779</td>
+            <td class="numeric">0.642</td>
+            <td class="numeric">3.71</td>
+            <td class="numeric">24.7 hrs</td>
+            <td class="numeric">1.88</td>
+            <td class="center numeric">2</td>
+          </tr>
+
+          <tr>
+            <th scope="row">
+              <div class="planet-cell">
+                <div class="planet-swatch p-jupiter" aria-hidden="true">Ju</div>
+                <div>
+                  <div class="planet-name">Jupiter</div>
+                  <div class="muted">The Gas Giant</div>
+                </div>
+              </div>
+            </th>
+            <td class="numeric">5</td>
+            <td class="numeric">139,820</td>
+            <td class="numeric">1,898</td>
+            <td class="numeric">24.79</td>
+            <td class="numeric">9.9 hrs</td>
+            <td class="numeric">11.86</td>
+            <td class="center numeric">79</td>
+          </tr>
+
+          <tr>
+            <th scope="row">
+              <div class="planet-cell">
+                <div class="planet-swatch p-saturn" aria-hidden="true">Sa</div>
+                <div>
+                  <div class="planet-name">Saturn</div>
+                  <div class="muted">The Ringed Planet</div>
+                </div>
+              </div>
+            </th>
+            <td class="numeric">6</td>
+            <td class="numeric">116,460</td>
+            <td class="numeric">568</td>
+            <td class="numeric">10.44</td>
+            <td class="numeric">10.7 hrs</td>
+            <td class="numeric">29.46</td>
+            <td class="center numeric">83</td>
+          </tr>
+
+          <tr>
+            <th scope="row">
+              <div class="planet-cell">
+                <div class="planet-swatch p-uranus" aria-hidden="true">Ur</div>
+                <div>
+                  <div class="planet-name">Uranus</div>
+                  <div class="muted">The Ice Giant</div>
+                </div>
+              </div>
+            </th>
+            <td class="numeric">7</td>
+            <td class="numeric">50,724</td>
+            <td class="numeric">86.8</td>
+            <td class="numeric">8.69</td>
+            <td class="numeric">17.2 hrs</td>
+            <td class="numeric">84.01</td>
+            <td class="center numeric">27</td>
+          </tr>
+
+          <tr>
+            <th scope="row">
+              <div class="planet-cell">
+                <div class="planet-swatch p-neptune" aria-hidden="true">Ne</div>
+                <div>
+                  <div class="planet-name">Neptune</div>
+                  <div class="muted">Farthest from the Sun</div>
+                </div>
+              </div>
+            </th>
+            <td class="numeric">8</td>
+            <td class="numeric">49,244</td>
+            <td class="numeric">102</td>
+            <td class="numeric">11.15</td>
+            <td class="numeric">16.1 hrs</td>
+            <td class="numeric">164.8</td>
+            <td class="center numeric">14</td>
+          </tr>
+        </tbody>
+      </table>
+      </table>
+    </div>
+
+   
+  </div>
+
+
+</body>
+</html>
